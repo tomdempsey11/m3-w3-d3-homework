@@ -1,0 +1,17 @@
+/* Imports */
+@import './colors';
+@import './mixins';
+@import './nav';
+@import './main';
+
+/* Global frame */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+
+body {
+  background: $gold;          /* outer gold */
+  font-family: $body-font;
+  color: $charcoal;
+}
+
+

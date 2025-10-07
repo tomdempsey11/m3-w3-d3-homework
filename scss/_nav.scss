@@ -1,0 +1,27 @@
+/* Top links */
+header {
+  nav {
+    max-width: $container-w;
+    margin: 0 auto;
+    padding: 16px 20px;
+
+    ul {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+
+      li { font-family: $body-font; color: $charcoal; font-weight: 800; }
+
+      a {
+        text-decoration: none;
+        color: $charcoal;
+
+        &:hover { text-decoration: underline; }
+      }
+    }
+  }
+}
+

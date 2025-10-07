@@ -1,0 +1,19 @@
+/* Variables (match expected reference look) */
+$gold: #daa60e;
+$blue: #3a6bd4;
+$white: #ffffff;
+$charcoal: #313130;
+$grey-200: #cccccc;
+$grey-panel: #dcdcdc;   // left panel gray
+
+/* Fonts */
+$display-font: 'Sacramento', cursive;
+$body-font: Arial, Helvetica, sans-serif;
+
+/* Layout helpers */
+$container-w: 1200px;
+$intro-min-h: 480px;
+
+/* Flat UI (no rounded corners / no shadows) */
+$radius: 0;
+$shadow: none;
